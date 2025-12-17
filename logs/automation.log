@@ -1,0 +1,259 @@
+2025-12-17 16:23:27,244 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 16:23:27,244 - [33mPress CTRL+C to quit[0m
+2025-12-17 16:23:27,247 -  * Restarting with stat
+2025-12-17 16:23:28,826 -  * Debugger is active!
+2025-12-17 16:23:28,830 -  * Debugger PIN: 567-673-815
+2025-12-17 16:32:30,662 - 127.0.0.1 - - [17/Dec/2025 16:32:30] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-17 16:32:30,926 - 127.0.0.1 - - [17/Dec/2025 16:32:30] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-17 16:32:30,968 - 127.0.0.1 - - [17/Dec/2025 16:32:30] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-17 16:32:31,089 - 127.0.0.1 - - [17/Dec/2025 16:32:31] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=tniIrr2yEEMrcZ5eNdQT HTTP/1.1" 200 -
+2025-12-17 16:32:31,105 - 127.0.0.1 - - [17/Dec/2025 16:32:31] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-17 16:47:19,993 -  * Detected change in 'C:\\Users\\HP\\desktop\\rpa_agginment\\app.py', reloading
+2025-12-17 16:47:20,218 -  * Restarting with stat
+2025-12-17 16:47:22,664 -  * Debugger is active!
+2025-12-17 16:47:22,667 -  * Debugger PIN: 567-673-815
+2025-12-17 16:48:26,122 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 16:48:26,122 - [33mPress CTRL+C to quit[0m
+2025-12-17 16:48:26,124 -  * Restarting with stat
+2025-12-17 16:48:27,746 -  * Debugger is active!
+2025-12-17 16:48:27,749 -  * Debugger PIN: 567-673-815
+2025-12-17 17:07:43,895 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 17:07:43,896 - [33mPress CTRL+C to quit[0m
+2025-12-17 17:07:43,899 -  * Restarting with stat
+2025-12-17 17:07:45,241 -  * Debugger is active!
+2025-12-17 17:07:45,246 -  * Debugger PIN: 130-123-542
+2025-12-17 17:08:10,310 - 127.0.0.1 - - [17/Dec/2025 17:08:10] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-17 17:08:10,547 - 127.0.0.1 - - [17/Dec/2025 17:08:10] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:08:10,568 - 127.0.0.1 - - [17/Dec/2025 17:08:10] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-17 17:08:10,673 - 127.0.0.1 - - [17/Dec/2025 17:08:10] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=zS5eG91EOai3dK8nfVkG HTTP/1.1" 200 -
+2025-12-17 17:16:11,935 - 127.0.0.1 - - [17/Dec/2025 17:16:11] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-17 17:16:11,959 - 127.0.0.1 - - [17/Dec/2025 17:16:11] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:16:11,961 - 127.0.0.1 - - [17/Dec/2025 17:16:11] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-17 17:16:11,995 - 127.0.0.1 - - [17/Dec/2025 17:16:11] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=zS5eG91EOai3dK8nfVkG HTTP/1.1[0m" 304 -
+2025-12-17 17:16:12,047 - 127.0.0.1 - - [17/Dec/2025 17:16:12] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-17 17:16:12,852 - 127.0.0.1 - - [17/Dec/2025 17:16:12] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-17 17:16:12,877 - 127.0.0.1 - - [17/Dec/2025 17:16:12] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:16:12,883 - 127.0.0.1 - - [17/Dec/2025 17:16:12] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-17 17:16:12,894 - 127.0.0.1 - - [17/Dec/2025 17:16:12] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=zS5eG91EOai3dK8nfVkG HTTP/1.1[0m" 304 -
+2025-12-17 17:16:12,920 - 127.0.0.1 - - [17/Dec/2025 17:16:12] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-17 17:16:37,843 - 127.0.0.1 - - [17/Dec/2025 17:16:37] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-17 17:16:37,884 - 127.0.0.1 - - [17/Dec/2025 17:16:37] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:16:37,893 - 127.0.0.1 - - [17/Dec/2025 17:16:37] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-17 17:16:38,055 - 127.0.0.1 - - [17/Dec/2025 17:16:38] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=zS5eG91EOai3dK8nfVkG HTTP/1.1[0m" 304 -
+2025-12-17 17:19:19,054 - 127.0.0.1 - - [17/Dec/2025 17:19:19] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2025-12-17 17:19:19,104 - 127.0.0.1 - - [17/Dec/2025 17:19:19] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:19:19,114 - 127.0.0.1 - - [17/Dec/2025 17:19:19] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-17 17:19:19,257 - 127.0.0.1 - - [17/Dec/2025 17:19:19] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=zS5eG91EOai3dK8nfVkG HTTP/1.1[0m" 304 -
+2025-12-17 17:22:14,469 - 127.0.0.1 - - [17/Dec/2025 17:22:14] "GET / HTTP/1.1" 200 -
+2025-12-17 17:22:14,511 - 127.0.0.1 - - [17/Dec/2025 17:22:14] "GET /static/style.css HTTP/1.1" 200 -
+2025-12-17 17:22:14,573 - 127.0.0.1 - - [17/Dec/2025 17:22:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-17 17:27:30,007 - Automation started
+2025-12-17 17:27:30,007 - ====== WebDriver manager ======
+2025-12-17 17:27:31,630 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:27:32,598 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:27:33,580 - There is no [win64] chromedriver "143.0.7499.146" for browser google-chrome "143.0.7499" in cache
+2025-12-17 17:27:33,581 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:27:35,711 - WebDriver version 143.0.7499.146 selected
+2025-12-17 17:27:35,721 - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.146/win32/chromedriver-win32.zip
+2025-12-17 17:27:35,721 - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.146/win32/chromedriver-win32.zip
+2025-12-17 17:27:36,544 - Driver downloading response is 200
+2025-12-17 17:27:37,184 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:27:39,676 - Driver has been saved in cache [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146]
+2025-12-17 17:27:39,679 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:27:39,679 - 127.0.0.1 - - [17/Dec/2025 17:27:39] "POST / HTTP/1.1" 200 -
+2025-12-17 17:27:39,700 - 127.0.0.1 - - [17/Dec/2025 17:27:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:27:59,876 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 17:27:59,877 - [33mPress CTRL+C to quit[0m
+2025-12-17 17:27:59,881 -  * Restarting with stat
+2025-12-17 17:28:02,867 -  * Debugger is active!
+2025-12-17 17:28:02,869 -  * Debugger PIN: 130-123-542
+2025-12-17 17:29:30,466 - Automation started
+2025-12-17 17:29:30,466 - ====== WebDriver manager ======
+2025-12-17 17:29:32,008 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:29:32,762 - Automation started
+2025-12-17 17:29:32,762 - ====== WebDriver manager ======
+2025-12-17 17:29:33,219 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:29:33,920 - Automation started
+2025-12-17 17:29:33,921 - ====== WebDriver manager ======
+2025-12-17 17:29:34,030 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:29:34,031 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:29:34,039 - 127.0.0.1 - - [17/Dec/2025 17:29:34] "POST / HTTP/1.1" 200 -
+2025-12-17 17:29:34,430 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:29:35,295 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:29:35,442 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:29:36,501 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:29:36,502 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:29:36,503 - 127.0.0.1 - - [17/Dec/2025 17:29:36] "POST / HTTP/1.1" 200 -
+2025-12-17 17:29:36,643 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:29:37,797 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:29:37,798 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:29:37,799 - 127.0.0.1 - - [17/Dec/2025 17:29:37] "POST / HTTP/1.1" 200 -
+2025-12-17 17:29:37,976 - 127.0.0.1 - - [17/Dec/2025 17:29:37] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:30:50,573 - Automation started
+2025-12-17 17:30:50,574 - ====== WebDriver manager ======
+2025-12-17 17:30:51,907 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:30:53,111 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:30:54,295 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:30:54,298 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:30:54,302 - 127.0.0.1 - - [17/Dec/2025 17:30:54] "POST / HTTP/1.1" 200 -
+2025-12-17 17:30:54,384 - 127.0.0.1 - - [17/Dec/2025 17:30:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:40:17,307 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 17:40:17,307 - [33mPress CTRL+C to quit[0m
+2025-12-17 17:40:17,311 -  * Restarting with stat
+2025-12-17 17:40:19,930 -  * Debugger is active!
+2025-12-17 17:40:19,932 -  * Debugger PIN: 130-123-542
+2025-12-17 17:40:41,404 - Automation started
+2025-12-17 17:40:41,404 - ====== WebDriver manager ======
+2025-12-17 17:40:42,939 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:40:44,057 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:40:45,305 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:40:45,309 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:40:45,338 - 127.0.0.1 - - [17/Dec/2025 17:40:45] "POST / HTTP/1.1" 200 -
+2025-12-17 17:40:45,536 - 127.0.0.1 - - [17/Dec/2025 17:40:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:47:14,137 -  * Detected change in 'C:\\Users\\HP\\desktop\\rpa_agginment\\automation.py', reloading
+2025-12-17 17:47:14,326 -  * Restarting with stat
+2025-12-17 17:47:16,240 -  * Debugger is active!
+2025-12-17 17:47:16,243 -  * Debugger PIN: 130-123-542
+2025-12-17 17:47:21,035 -  * Detected change in 'C:\\Users\\HP\\desktop\\rpa_agginment\\automation.py', reloading
+2025-12-17 17:47:21,351 -  * Restarting with stat
+2025-12-17 17:47:22,978 -  * Debugger is active!
+2025-12-17 17:47:22,981 -  * Debugger PIN: 130-123-542
+2025-12-17 17:47:42,302 - Automation started
+2025-12-17 17:47:42,302 - ====== WebDriver manager ======
+2025-12-17 17:47:43,767 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:47:44,438 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:47:45,119 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:47:45,121 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:47:45,145 - 127.0.0.1 - - [17/Dec/2025 17:47:45] "POST / HTTP/1.1" 200 -
+2025-12-17 17:47:45,337 - 127.0.0.1 - - [17/Dec/2025 17:47:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:48:48,290 -  * Detected change in 'C:\\Users\\HP\\desktop\\rpa_agginment\\app.py', reloading
+2025-12-17 17:48:48,468 -  * Restarting with stat
+2025-12-17 17:48:50,248 -  * Debugger is active!
+2025-12-17 17:48:50,251 -  * Debugger PIN: 130-123-542
+2025-12-17 17:52:33,251 -  * Detected change in 'C:\\Users\\HP\\desktop\\rpa_agginment\\automation.py', reloading
+2025-12-17 17:52:33,413 -  * Restarting with stat
+2025-12-17 17:53:57,878 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 17:53:57,878 - [33mPress CTRL+C to quit[0m
+2025-12-17 17:53:57,881 -  * Restarting with stat
+2025-12-17 17:54:00,672 -  * Debugger is active!
+2025-12-17 17:54:00,676 -  * Debugger PIN: 130-123-542
+2025-12-17 17:56:52,335 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 17:56:52,336 - [33mPress CTRL+C to quit[0m
+2025-12-17 17:56:52,339 -  * Restarting with stat
+2025-12-17 17:56:54,539 -  * Debugger is active!
+2025-12-17 17:56:54,541 -  * Debugger PIN: 130-123-542
+2025-12-17 17:57:02,545 - Automation started
+2025-12-17 17:57:02,545 - ====== WebDriver manager ======
+2025-12-17 17:57:04,039 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:57:04,796 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:57:05,500 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:57:05,502 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:57:05,755 - 127.0.0.1 - - [17/Dec/2025 17:57:05] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-12-17 17:57:05,988 - 127.0.0.1 - - [17/Dec/2025 17:57:05] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-17 17:57:05,994 - 127.0.0.1 - - [17/Dec/2025 17:57:05] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:57:06,064 - 127.0.0.1 - - [17/Dec/2025 17:57:06] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=ixzN2tyuCDzcC8xWaHv3 HTTP/1.1" 200 -
+2025-12-17 17:57:06,081 - 127.0.0.1 - - [17/Dec/2025 17:57:06] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-17 17:57:14,201 - Automation started
+2025-12-17 17:57:14,201 - ====== WebDriver manager ======
+2025-12-17 17:57:15,606 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:57:16,754 - Get LATEST chromedriver version for google-chrome
+2025-12-17 17:57:18,252 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 17:57:18,253 - 'str' object has no attribute 'capabilities'
+2025-12-17 17:57:18,286 - 127.0.0.1 - - [17/Dec/2025 17:57:18] "[35m[1mPOST / HTTP/1.1[0m" 500 -
+2025-12-17 17:57:18,335 - 127.0.0.1 - - [17/Dec/2025 17:57:18] "[36mGET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-17 17:57:18,337 - 127.0.0.1 - - [17/Dec/2025 17:57:18] "[36mGET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-17 17:57:18,355 - 127.0.0.1 - - [17/Dec/2025 17:57:18] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png&s=ixzN2tyuCDzcC8xWaHv3 HTTP/1.1[0m" 304 -
+2025-12-17 17:57:18,378 - 127.0.0.1 - - [17/Dec/2025 17:57:18] "[36mGET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-17 18:01:13,013 -  * Detected change in 'C:\\Users\\HP\\desktop\\rpa_agginment\\app.py', reloading
+2025-12-17 18:01:13,304 -  * Restarting with stat
+2025-12-17 18:01:14,995 -  * Debugger is active!
+2025-12-17 18:01:14,998 -  * Debugger PIN: 130-123-542
+2025-12-17 18:01:31,624 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-17 18:01:31,624 - [33mPress CTRL+C to quit[0m
+2025-12-17 18:01:31,626 -  * Restarting with stat
+2025-12-17 18:01:34,527 -  * Debugger is active!
+2025-12-17 18:01:34,530 -  * Debugger PIN: 130-123-542
+2025-12-17 18:01:46,537 - Automation started
+2025-12-17 18:01:46,537 - ====== WebDriver manager ======
+2025-12-17 18:01:48,060 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:01:49,278 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:01:50,649 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:01:50,650 - 'str' object has no attribute 'capabilities'
+2025-12-17 18:01:50,667 - 127.0.0.1 - - [17/Dec/2025 18:01:50] "POST / HTTP/1.1" 200 -
+2025-12-17 18:02:04,485 - Automation started
+2025-12-17 18:02:04,485 - ====== WebDriver manager ======
+2025-12-17 18:02:05,909 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:02:07,151 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:02:08,668 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:02:08,669 - 'str' object has no attribute 'capabilities'
+2025-12-17 18:02:08,671 - 127.0.0.1 - - [17/Dec/2025 18:02:08] "POST / HTTP/1.1" 200 -
+2025-12-17 18:02:43,213 - Automation started
+2025-12-17 18:02:43,213 - ====== WebDriver manager ======
+2025-12-17 18:02:44,571 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:02:45,733 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:02:46,953 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:02:46,954 - 'str' object has no attribute 'capabilities'
+2025-12-17 18:02:46,957 - 127.0.0.1 - - [17/Dec/2025 18:02:46] "POST / HTTP/1.1" 200 -
+2025-12-17 18:07:01,770 - Automation started
+2025-12-17 18:07:01,771 - ====== WebDriver manager ======
+2025-12-17 18:07:03,276 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:07:04,660 - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:07:06,214 - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:07:06,216 - 'str' object has no attribute 'capabilities'
+2025-12-17 18:07:06,218 - 127.0.0.1 - - [17/Dec/2025 18:07:06] "POST / HTTP/1.1" 200 -
+2025-12-17 18:25:40,763 -  * Detected change in 'C:\\Users\\HP\\desktop\\rpa_agginment\\automation.py', reloading
+2025-12-17 18:25:40,915 -  * Restarting with stat
+2025-12-17 18:25:42,406 - WARNING -  * Debugger is active!
+2025-12-17 18:25:42,410 - INFO -  * Debugger PIN: 130-123-542
+2025-12-17 18:25:59,722 - INFO - Automation started
+2025-12-17 18:25:59,723 - INFO - ====== WebDriver manager ======
+2025-12-17 18:26:01,224 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:26:01,858 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:26:02,504 - INFO - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:26:08,717 - INFO - Opened OrangeHRM site
+2025-12-17 18:26:09,551 - INFO - Login submitted
+2025-12-17 18:26:11,312 - INFO - Login successful
+2025-12-17 18:26:20,089 - WARNING - No employee rows found
+2025-12-17 18:26:21,022 - INFO - Automation completed successfully
+2025-12-17 18:26:23,314 - INFO - 127.0.0.1 - - [17/Dec/2025 18:26:23] "POST / HTTP/1.1" 200 -
+2025-12-17 18:26:30,514 - INFO - Automation started
+2025-12-17 18:26:30,515 - INFO - ====== WebDriver manager ======
+2025-12-17 18:26:31,859 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:26:32,450 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:26:33,049 - INFO - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:26:37,641 - INFO - Opened OrangeHRM site
+2025-12-17 18:26:38,466 - INFO - Login submitted
+2025-12-17 18:26:40,185 - INFO - Login successful
+2025-12-17 18:26:48,895 - WARNING - No employee rows found
+2025-12-17 18:26:50,462 - INFO - Automation completed successfully
+2025-12-17 18:26:52,752 - INFO - 127.0.0.1 - - [17/Dec/2025 18:26:52] "POST / HTTP/1.1" 200 -
+2025-12-17 18:27:53,481 - INFO - Automation started
+2025-12-17 18:27:53,482 - INFO - ====== WebDriver manager ======
+2025-12-17 18:27:54,807 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:27:55,421 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:27:56,067 - INFO - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:28:01,317 - INFO - Opened OrangeHRM site
+2025-12-17 18:28:02,158 - INFO - Login submitted
+2025-12-17 18:28:05,498 - INFO - Login successful
+2025-12-17 18:28:14,708 - WARNING - No employee rows found
+2025-12-17 18:28:16,237 - INFO - Automation completed successfully
+2025-12-17 18:28:18,574 - INFO - 127.0.0.1 - - [17/Dec/2025 18:28:18] "POST / HTTP/1.1" 200 -
+2025-12-17 18:32:40,692 - INFO - Automation started
+2025-12-17 18:32:40,692 - INFO - ====== WebDriver manager ======
+2025-12-17 18:32:42,029 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:32:42,797 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 18:32:43,493 - INFO - Driver [C:\Users\HP\.wdm\drivers\chromedriver\win64\143.0.7499.146\chromedriver-win32/chromedriver.exe] found in cache
+2025-12-17 18:32:57,471 - INFO - Opened OrangeHRM site
+2025-12-17 18:32:59,503 - INFO - Login submitted
+2025-12-17 18:33:01,632 - INFO - Login successful
+2025-12-17 18:33:10,936 - WARNING - No employee rows found
+2025-12-17 18:33:12,691 - INFO - Automation completed successfully
+2025-12-17 18:33:14,994 - INFO - 127.0.0.1 - - [17/Dec/2025 18:33:14] "POST / HTTP/1.1" 200 -
